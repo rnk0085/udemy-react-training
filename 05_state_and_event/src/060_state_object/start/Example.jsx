@@ -5,7 +5,10 @@ const Example = () => {
   const [person, setPerson] = useState(personObj);
 
   const changeName = (e) => {
-    setPerson({ name: e.target.value, age: person.age });
+    console.log({ ...person })
+    // console.log({ ...person } === person) // false
+    // setPerson({ name: e.target.value, age: person.age });
+    setPerson({ ...person, name: e.target.value })
   };
 
   const changeAge = (e) => {
