@@ -10,7 +10,10 @@ const Example = () => {
 
   return (
     <>
-      <button className={`btn ${isSelected ? "selected" : ""}`} onClick={clickHandler}>
+      <button
+        className={`btn ${isSelected ? "selected" : ""}`}
+        onClick={clickHandler}
+      >
         ボタン
       </button>
       <SubButton />
