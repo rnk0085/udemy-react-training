@@ -15,6 +15,8 @@ const Example = () => {
     fontWeight: "bold",
     cursor: "pointer",
     backgroundColor: isSelected ? "pink" : "",
+    // ::before, ::after, :hover, :actove などの擬似セレクタが使えない]
+    // @media メディアクエリも使えない
   };
 
   return (
