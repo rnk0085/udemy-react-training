@@ -1,7 +1,9 @@
 import { useState } from "react";
 
 import SubButton from "./components/SubButton";
-import "./Example.css";
+import styles from "./Example.module.css";
+
+console.log(styles);
 
 const Example = () => {
   const [isSelected, setIsSelected] = useState(false);
@@ -11,7 +13,7 @@ const Example = () => {
   return (
     <>
       <button
-        className={`btn ${isSelected ? "selected" : ""}`}
+        className={`${styles.btn} ${isSelected ? styles.selected : ""}`}
         onClick={clickHandler}
       >
         ボタン
