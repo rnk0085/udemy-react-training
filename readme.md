@@ -1,3 +1,6 @@
+React(v18)完全入門ガイド｜Hooks、Next14、Redux、TypeScript
+https://www.udemy.com/course/react-complete-guide/learn/lecture/31587898#overview
+
 # 環境設定
 
 ## 使用するソフトウェア
